@@ -1,0 +1,77 @@
+/* Завдання 2, варіант 10: шестерня */
+
+.images {
+    display: flex;
+    gap: 80px;
+}
+
+.gear {
+    position: relative;
+    width: 160px;
+    height: 160px;
+}
+
+/* основне коло шестерні */
+.body {
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #a6a6a6;
+}
+
+/* білі круглі "вирізи" між зубцями */
+.notch {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+
+/* отвір у центрі */
+.hole {
+    position: absolute;
+    left: 55px;
+    top: 55px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+
+
+/* ===== 1. Варіант через position =====
+   Кожен виріз ставимо вручну координатами left/top.
+   Центри вирізів лежать на колі радіусом 75px
+   під кутами 22.5°, 67.5°, 112.5° ... (через 45°). */
+
+.gear-position .n1 { left: 90.7px;  top: -7.3px; }
+.gear-position .n2 { left: 131.3px; top: 33.3px; }
+.gear-position .n3 { left: 131.3px; top: 90.7px; }
+.gear-position .n4 { left: 90.7px;  top: 131.3px; }
+.gear-position .n5 { left: 33.3px;  top: 131.3px; }
+.gear-position .n6 { left: -7.3px;  top: 90.7px; }
+.gear-position .n7 { left: -7.3px;  top: 33.3px; }
+.gear-position .n8 { left: 33.3px;  top: -7.3px; }
+
+
+/* ===== 2. Варіант через transform =====
+   Усі вирізи стоять у центрі, а потім кожен
+   повертаємо на свій кут і зсуваємо на 75px від центру. */
+
+.gear-transform .notch {
+    left: 62px;
+    top: 62px;
+}
+
+.gear-transform .n1 { transform: rotate(22.5deg)  translateY(-75px); }
+.gear-transform .n2 { transform: rotate(67.5deg)  translateY(-75px); }
+.gear-transform .n3 { transform: rotate(112.5deg) translateY(-75px); }
+.gear-transform .n4 { transform: rotate(157.5deg) translateY(-75px); }
+.gear-transform .n5 { transform: rotate(202.5deg) translateY(-75px); }
+.gear-transform .n6 { transform: rotate(247.5deg) translateY(-75px); }
+.gear-transform .n7 { transform: rotate(292.5deg) translateY(-75px); }
+.gear-transform .n8 { transform: rotate(337.5deg) translateY(-75px); }

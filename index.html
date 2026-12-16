@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Довгань Л. О., ІМ-43, ЛР №2, варіант 10</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Завдання 1: стилі таблиці (в цьому ж файлі) -->
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 600px;
+            margin-bottom: 40px;
+        }
+
+        td {
+            border: 2px solid #555;
+            height: 35px;
+            padding: 4px 8px;
+        }
+
+        /* 1-й рядок: #nn8f8f, nn = 10 */
+        .row1 td {
+            background-color: #108f8f;
+            color: #ffffff;
+        }
+
+        /* 2-й рядок: #f5f5nn, nn = 10 */
+        .row2 td {
+            background-color: #f5f510;
+            color: #1a1a1a;
+        }
+
+        /* при наведенні кольори фону і тексту міняються місцями */
+        .row1:hover td {
+            background-color: #ffffff;
+            color: #108f8f;
+        }
+
+        .row2:hover td {
+            background-color: #1a1a1a;
+            color: #f5f510;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>Завдання 1</h3>
+    <table>
+        <tr class="row1">
+            <td></td>
+            <td></td>
+            <td rowspan="2">Довгань</td>
+            <td>Леся</td>
+            <td rowspan="2">Олександрівна</td>
+        </tr>
+        <tr class="row2">
+            <td colspan="2">ІМ-43</td>
+            <td>ЛР-2, варіант 10</td>
+        </tr>
+        <tr>
+            <td colspan="2"></td>
+            <td colspan="3"></td>
+        </tr>
+    </table>
+
+    <h3>Завдання 2</h3>
+    <div class="images">
+
+        <!-- 1. Шестерня за допомогою position -->
+        <div class="gear gear-position">
+            <div class="body"></div>
+            <div class="notch n1"></div>
+            <div class="notch n2"></div>
+            <div class="notch n3"></div>
+            <div class="notch n4"></div>
+            <div class="notch n5"></div>
+            <div class="notch n6"></div>
+            <div class="notch n7"></div>
+            <div class="notch n8"></div>
+            <div class="hole"></div>
+        </div>
+
+        <!-- 2. Шестерня за допомогою transform -->
+        <div class="gear gear-transform">
+            <div class="body"></div>
+            <div class="notch n1"></div>
+            <div class="notch n2"></div>
+            <div class="notch n3"></div>
+            <div class="notch n4"></div>
+            <div class="notch n5"></div>
+            <div class="notch n6"></div>
+            <div class="notch n7"></div>
+            <div class="notch n8"></div>
+            <div class="hole"></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
